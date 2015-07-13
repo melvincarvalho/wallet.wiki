@@ -1,0 +1,23 @@
+Iron wallets are the first phase of rolled out wallets.  Future wallets are anticipated to be bronze, silver and gold.
+
+Iron wallets start with a coinbase of 1 million bits.
+
+The first tranche of 100,000 bits is triggered to a named notary (normally a bot) on startup.  This first allocation is distributed according to rules decided by the owners.
+
+Normally a distribution will be based on ongoing work done over github.
+
+After the first 100k is used, the next 100k should be triggered.  It is normal to tweak the rules after each tranche.  
+
+A project will also normally have a donation address which bitcoins can be sent to.
+
+A project will normally have a proof of reserves that can be used in a withdrawal workflow, normally involving a cold wallet.
+
+A project can normally assign payments for common tasks such as commits.
+
+A project can normally assign bounties to issues.
+
+Generally payments are considered first order functions of the web, allowing triggers, events and smart contracts.  
+
+Inter wallet trading will allow rich interaction between wallets and projects.
+
+Arbitrarily complex workflows can be built on top of the base system.
