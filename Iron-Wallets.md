@@ -4,7 +4,7 @@ Iron wallets start with a coinbase of 1 million bits.
 
 The first tranche of 100,000 bits is triggered to a named notary (normally a bot) on startup.  This first allocation is distributed according to rules decided by the owners.
 
-Normally a distribution will be based on ongoing work done over github.
+Normally a distribution will be based on existing, and ongoing work done over github.
 
 After the first 100k is used, the next 100k should be triggered.  It is normal to tweak the rules after each tranche.  
 
