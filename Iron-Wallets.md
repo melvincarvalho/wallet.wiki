@@ -20,4 +20,6 @@ Generally payments are considered first order functions of the web, allowing tri
 
 Inter wallet trading will allow rich interaction between wallets and projects.
 
+Bits accrued over time will give a proof of contribution and also will normally be assigned ownership of all the funds donated to the project.
+
 Arbitrarily complex workflows can be built on top of the base system.
