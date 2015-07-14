@@ -24,6 +24,8 @@ Inter wallet trading will allow rich interaction between wallets and projects.
 
 Bits accrued over time will give a proof of contribution and also will normally be assigned ownership of all the funds donated to the project.
 
+Rewards can be given to project members on the public ledger for contributions (aka marking)
+
 Arbitrarily complex workflows can be built on top of the base system.
 
 Github base rewards
