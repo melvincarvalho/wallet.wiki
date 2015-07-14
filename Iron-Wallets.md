@@ -18,7 +18,7 @@ A project can normally assign payments for common tasks such as commits.
 
 A project can normally assign bounties to issues.
 
-Generally payments are considered first order functions of the web, allowing triggers, events and smart contracts.  
+Generally payments are considered first order functions of the web, allowing triggers, hooks, event propagation and smart contracts.  JavaScript is the turing complete scripting language.  Notaries and oracles can be included using linked data.
 
 Inter wallet trading will allow rich interaction between wallets and projects.
 
