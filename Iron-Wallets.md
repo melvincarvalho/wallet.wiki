@@ -10,7 +10,7 @@ Normally a distribution will be based on existing, and ongoing work done over gi
 
 After the first 100k is used, the next 100k should be triggered.  It is normal to tweak the rules after each tranche.  
 
-A project will also normally have a donation address which bitcoins can be sent to.
+A project will also normally have a donation address which bitcoins can be sent to.  As the project creates value, the coinbase moves to at least full reserve.
 
 A project will normally have a proof of reserves that can be used in a withdrawal workflow, normally involving a cold wallet.
 
